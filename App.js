@@ -3,7 +3,7 @@ const heading = React.createElement(
   {
     id: "heading",
   },
-  "Hello World react",
+  "Hello World",
 );
 const root = ReactDOM.createRoot(document.querySelector(".root"));
 root.render(heading);
